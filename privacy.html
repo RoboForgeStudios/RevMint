@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — RevMint: OBD2 Car Scanner</title>
+  <meta name="description" content="Privacy Policy for RevMint: OBD2 Car Scanner (com.roboforgestudios.revmint) by RoboForgeStudios. 100% offline vehicle diagnostics with zero ads and zero trackers." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>RevMint</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal-wrap">
+    <div class="container">
+      <article class="legal-card">
+        <h1>Privacy Policy</h1>
+        <p><strong>RevMint: OBD2 Car Scanner</strong></p>
+
+        <div class="legal-meta">
+          <span><strong>Package ID:</strong> <code>com.roboforgestudios.revmint</code></span>
+          <span><strong>Developer:</strong> RoboForgeStudios</span>
+          <span><strong>Effective Date:</strong> December 15, 2026</span>
+          <span><strong>Contact:</strong> <a href="mailto:support@roboforgestudios.com">support@roboforgestudios.com</a></span>
+        </div>
+
+        <div class="callout">
+          <strong>Plain-English Summary:</strong> RevMint is built as a <strong>100% offline-first</strong> diagnostic tool.
+          We do not require user accounts, we do not show advertisements, we do not integrate third-party analytics or crash-tracking SDKs,
+          and we never upload your VIN, diagnostic fault codes, or vehicle telemetry to our servers.
+        </div>
+
+        <h2>1. Information We Do Not Collect</h2>
+        <p>RoboForgeStudios does <strong>not</strong> collect, transmit, rent, sell, or share:</p>
+        <ul>
+          <li>Vehicle Identification Numbers (VINs), license plates, ECU identifiers, or diagnostic trouble codes (DTCs).</li>
+          <li>Live sensor telemetry, freeze-frame snapshots, battery test logs, or pre-purchase inspection reports.</li>
+          <li>Personal identity data (name, email, phone number) or user accounts.</li>
+          <li>GPS location data or background movement history.</li>
+          <li>Advertising identifiers — RevMint explicitly removes <code>com.google.android.gms.permission.AD_ID</code> from its Android manifest.</li>
+        </ul>
+
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>
+          All operational data created while using RevMint is stored exclusively on your Android device inside local app storage
+          (SQLite / Android DataStore) and never leaves your phone unless you explicitly export and share a report yourself:
+        </p>
+        <ul>
+          <li><strong>Garage Vehicle Profiles &amp; Scan History:</strong> Decoded VIN metadata, vehicle nicknames, saved pre-purchase audits, and diagnostic history.</li>
+          <li><strong>App Preferences:</strong> Selected language, day/night theme, measurement units, and saved ELM327 adapter preferences.</li>
+          <li><strong>Exported Files (User-Initiated):</strong> PDF inspection reports, PNG summary cards, and CSV sensor logs are generated locally on-device and shared only through Android's standard share sheet when you explicitly tap Share or Export.</li>
+        </ul>
+
+        <h2>3. Android Permissions &amp; Why We Request Them</h2>
+        <p>Every permission requested by RevMint is used strictly on-device to communicate with your ELM327 OBD-II hardware:</p>
+        <ul>
+          <li>
+            <strong>Bluetooth (<code>BLUETOOTH_SCAN</code>, <code>BLUETOOTH_CONNECT</code>, and legacy <code>BLUETOOTH</code> / <code>BLUETOOTH_ADMIN</code> on Android ≤ 11):</strong>
+            Used solely to discover and connect to Bluetooth Classic (SPP) and Bluetooth Low Energy (BLE) ELM327 adapters.
+            On Android 12 and newer (API 31+), <code>BLUETOOTH_SCAN</code> declares <code>neverForLocation</code> so no GPS permission is requested.
+          </li>
+          <li>
+            <strong>Location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code> — Android ≤ 11 only):</strong>
+            Restricted via <code>maxSdkVersion="30"</code>. Required exclusively by legacy Android OS versions to discover nearby Bluetooth devices.
+            RevMint does not read, record, or transmit your geographic location.
+          </li>
+          <li>
+            <strong>Local Network &amp; Wi-Fi (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>CHANGE_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>):</strong>
+            Used strictly to open local TCP socket connections to Wi-Fi ELM327 adapters (typically <code>192.168.0.10:35000</code>) over the adapter's local Wi-Fi hotspot,
+            and for Google Play Billing / Play Store in-app review &amp; update services. All core diagnostics, VIN decoding, DTC lookup, and PDF/PNG exports work completely offline.
+          </li>
+          <li>
+            <strong>USB Host (<code>android.hardware.usb.host</code>):</strong>
+            Optional hardware capability used only if you plug in a wired USB-OTG ELM327 adapter (FTDI, CH340/CH341, CP210x, PL2303, CDC-ACM).
+          </li>
+          <li>
+            <strong>Vibration (<code>VIBRATE</code>):</strong>
+            Used for optional haptic confirmation and thermal/voltage safety alerts during live telemetry.
+          </li>
+        </ul>
+
+        <h2>4. In-App Purchases &amp; Google Play Services</h2>
+        <p>
+          RevMint offers optional PRO upgrades (such as one-time passes, lifetime unlock, or recurring subscriptions:
+          <code>pro_pass_7d</code>, <code>pro_yearly</code>, <code>pro_monthly</code>, <code>pro_forever</code> / <code>pro_lifetime</code>)
+          processed exclusively through <strong>Google Play Billing</strong>.
+        </p>
+        <p>
+          Payment cards, billing addresses, receipts, and subscription status are processed by Google LLC under
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
+          RevMint never receives or stores your credit card or payment details — it only queries Google Play Services for your active entitlement status so you can unlock PRO and restore purchases across devices.
+        </p>
+
+        <h2>5. Data Retention &amp; Deletion</h2>
+        <p>Because your vehicle data resides only on your device, you have complete control at all times:</p>
+        <ul>
+          <li>Delete individual vehicles, scan history entries, or logs directly inside the Garage section of RevMint.</li>
+          <li>Permanently erase all locally stored app data at any time via Android <em>Settings → Apps → RevMint → Storage → Clear storage</em>, or by uninstalling the app.</li>
+        </ul>
+
+        <h2>6. Children's Privacy</h2>
+        <p>
+          RevMint is an automotive diagnostic utility intended for vehicle owners and mechanics and is not directed to children under 13
+          (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children.
+        </p>
+
+        <h2>7. Third-Party Links &amp; Open-Source Data</h2>
+        <p>
+          RevMint ships a pre-built offline SQLite database of generic OBD-II diagnostic trouble codes, SAE J1979 PID definitions, and VIN World Manufacturer Identifiers (WMI).
+          If you tap external links (such as Google Play Store subscription management), those third-party sites are governed by their own privacy policies.
+        </p>
+
+        <h2>8. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy to reflect app updates or legal requirements. When we do, we will update the "Effective Date" at the top of this page.
+          Continued use of RevMint after changes are published constitutes acceptance of the revised policy.
+        </p>
+
+        <h2>9. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy or how RevMint handles permissions and local data, please contact RoboForgeStudios at:
+          <a href="mailto:support@roboforgestudios.com">support@roboforgestudios.com</a>.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 RoboForgeStudios · RevMint: OBD2 Car Scanner</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="mailto:support@roboforgestudios.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

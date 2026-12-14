@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RevMint — Offline OBD2 Car Scanner &amp; Used-Car Inspector</title>
+  <meta name="description" content="RevMint is a 100% offline, ad-free Android OBD-II diagnostic and used-car pre-purchase inspection app for ELM327 Bluetooth, BLE, Wi-Fi, and USB-OTG adapters." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>RevMint</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Overview</a>
+        <a href="#features">Features</a>
+        <a href="#adapters">Adapters</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">100% Offline · Zero Ads · Zero Trackers</span>
+          <h1>Honest OBD2 diagnostics &amp; 3-minute used-car inspection.</h1>
+          <p class="lead">
+            <strong>RevMint</strong> turns any standard ELM327 adapter into an offline automotive inspection lab.
+            Decode fault codes, detect recently cleared Check Engine lights before buying a car,
+            monitor live gauges, and export PDF/PNG reports — with zero cloud accounts and zero ads.
+          </p>
+          <div class="cta-row">
+            <!-- Update the Google Play URL once the app is live -->
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.roboforgestudios.revmint" target="_blank" rel="noopener noreferrer">
+              Get RevMint on Google Play
+            </a>
+            <a class="btn btn-outline" href="privacy.html">Read Privacy Policy</a>
+          </div>
+          <div class="trust-strip">
+            <span class="pill">Works 100% Offline</span>
+            <span class="pill">No Accounts Required</span>
+            <span class="pill">10 Languages</span>
+            <span class="pill">Built-in Demo Simulator</span>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Sample Pre-Purchase Scan Snapshot">
+          <div class="panel-header">
+            <span class="panel-title">3-Minute Used-Car Audit</span>
+            <span class="status-pill">OFFLINE READY</span>
+          </div>
+          <div class="metric-list">
+            <div class="metric-row">
+              <span class="metric-label">ELM327 Clone Check</span>
+              <span class="metric-val">Verified · 18 ms</span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-label">Distance Since DTC Clear</span>
+              <span class="metric-val">14,820 km</span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-label">Emission Readiness Monitors</span>
+              <span class="metric-val">8 / 8 Ready</span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-label">Fuel Trim (STFT / LTFT)</span>
+              <span class="metric-val">+1.6% / +2.3%</span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-label">Charging Voltage</span>
+              <span class="metric-val">14.2 V · Healthy</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section-title">Built for car buyers, drivers &amp; DIY mechanics</h2>
+        <p class="section-sub">
+          Everything runs locally on your Android phone with an embedded offline DTC encyclopedia and VIN WMI database — even in underground garages with zero signal.
+        </p>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-badge">FREE</span>
+            <h3>Adapter Pre-Scan &amp; Clone Detector</h3>
+            <p>
+              Automatically benchmarks ELM327 command support and latency, flags unreliable fake v2.1 clones,
+              decodes 17-character VINs, and maps supported ECUs and PIDs.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-badge pro">PRO</span>
+            <h3>3-Minute Pre-Purchase Audit</h3>
+            <p>
+              Catches recent fault-code wipes via Mode 01 PID 31/30, Permanent Mode 0A codes,
+              incomplete emission readiness monitors, alternator health, and fuel trim anomalies.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-badge">OFFLINE DB</span>
+            <h3>DTC Doctor &amp; Freeze Frame</h3>
+            <p>
+              Reads Confirmed (Mode 03), Pending (Mode 07), and Permanent (Mode 0A) fault codes across multiple ECUs,
+              paired with an instant offline full-text fault encyclopedia and safe confirmed Mode 04 reset.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-badge">LIVE 60 FPS</span>
+            <h3>Live Telemetry &amp; HUD Mode</h3>
+            <p>
+              Smooth Canvas gauges for RPM, coolant temperature, battery voltage, boost/load, fuel trims,
+              and speed — plus thermal &amp; voltage alarms, windshield HUD mirror, and CSV logging.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-badge pro">PRO</span>
+            <h3>Hybrid HV Battery &amp; Stress Tests</h3>
+            <p>
+              Inspects Toyota/Lexus HV traction battery block voltages &amp; pack delta, plus guided
+              cranking battery drop and alternator ripple load tests.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-badge pro">PRO</span>
+            <h3>Shareable PDF &amp; PNG Reports</h3>
+            <p>
+              Generate clean multi-section PDF vehicle inspection reports and 1080×1350 summary cards locally
+              on your device — ideal for used-car negotiations or service records.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="adapters">
+      <div class="container">
+        <h2 class="section-title">Compatible Adapters &amp; Protocols</h2>
+        <p class="section-sub">
+          Connects directly to standard OBD-II (SAE J1979 / ISO 15031) vehicles without proprietary dongles or cloud lock-in.
+        </p>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>Supported Connections</h3>
+            <p>
+              <strong>Bluetooth Classic (SPP)</strong>, <strong>Bluetooth Low Energy (BLE 4.0/5.0)</strong>,
+              <strong>Wi-Fi ELM327</strong> (<code>192.168.0.10:35000</code>), and
+              <strong>USB-OTG Serial</strong> (FTDI, CH340/CH341, CP210x, PL2303, CDC-ACM) — plus a built-in
+              <strong>Demo Simulator</strong> to explore every feature without hardware.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Supported Vehicle Protocols</h3>
+            <p>
+              ISO 15765-4 CAN (11-bit &amp; 29-bit, 250/500 kbps), ISO 14230-4 KWP2000,
+              ISO 9141-2, SAE J1850 PWM &amp; VPW, multi-ECU ISO-TP reassembly, and optional UDS read-only scanning.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="card">
+          <h3>Support &amp; Legal</h3>
+          <p>
+            Need help with an adapter, billing restoration, or feedback? Contact <strong>RoboForgeStudios</strong> at
+            <!-- Replace with your active Google Play Console support email if different -->
+            <a href="mailto:support@roboforgestudios.com">support@roboforgestudios.com</a>.
+          </p>
+          <div class="trust-strip">
+            <a class="pill" href="privacy.html">Privacy Policy</a>
+            <a class="pill" href="terms.html">Terms of Use</a>
+            <span class="pill">Package: com.roboforgestudios.revmint</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 RoboForgeStudios · RevMint: OBD2 Car Scanner</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="mailto:support@roboforgestudios.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
