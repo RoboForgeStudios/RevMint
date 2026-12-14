@@ -23,4 +23,4 @@ Your live URLs for Google Play Console will be:
 - Privacy Policy: `https://<YOUR_USERNAME>.github.io/revmint-site/privacy.html`
 - Terms of Use: `https://<YOUR_USERNAME>.github.io/revmint-site/terms.html`
 
-> **Before publishing:** Check `support@roboforgestudios.com` in `index.html`, `privacy.html`, and `terms.html` and replace it with your active Google Play Console developer email if different.
+> **Before publishing:** Check `woodgreen.dev@gmail.com` in `index.html`, `privacy.html`, and `terms.html` and replace it with your active Google Play Console developer email if different.
